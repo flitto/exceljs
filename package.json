@@ -1,6 +1,6 @@
 {
   "name": "exceljs",
-  "version": "4.4.0",
+  "version": "4.4.3",
   "description": "Excel Workbook Manager - Read and Write xlsx and csv Files.",
   "private": false,
   "license": "MIT",
@@ -57,7 +57,7 @@
     "install-build": "npm install && grunt build",
     "preversion": "npm run clean && npm run build && npm run test:version",
     "postversion": "git push --no-verify && git push --tags --no-verify",
-    "prepare": "husky"
+    "hooks:install": "husky"
   },
   "lint-staged": {
     "*.js": [
